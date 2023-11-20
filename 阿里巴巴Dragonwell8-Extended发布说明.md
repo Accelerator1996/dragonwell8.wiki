@@ -6,6 +6,29 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.16.17) (build 25
 
 ```
 # 特性
+## Misc
+- 更新版本号
+## GC
+- 我也不知道
+## GGG
+### 二级标题
+- 就这样吧
+# 提交记录
+|                                              summary                                               |                                  cr                                   |
+|----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+|[Misc] Update version                                                                               |[Issue#301]( https://github.com/Accelerator1996/dragonwell8/issues/301)|
+|Merge pull request #594 from kuaiwei/root_in_igvn                                                   |[CR#]()                                                                |
+|8219804: java/net/MulticastSocket/Promiscuous.java fails intermittently due to NumberFormatException|[CR#]()                                                                |
+
+
+# Alibaba Dragonwell 8.17.18-GA
+```
+openjdk version "1.8.0_382"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.16.17) (build 1.8.0_382-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.16.17) (build 25.382-b01, mixed mode)
+
+```
+# 特性
 # 提交记录
 |                                              summary                                               |                                  cr                                   |
 |----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
