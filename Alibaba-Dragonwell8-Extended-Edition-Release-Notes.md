@@ -1,4 +1,28 @@
 # Alibaba Dragonwell 8.20.21-GA
+```
+openjdk version "1.8.0_412"
+OpenJDK Runtime Environment (Alibaba Dragonwell Extended Edition 8.19.20) (build 1.8.0_412-b01)
+OpenJDK 64-Bit Server VM (Alibaba Dragonwell Extended Edition 8.19.20) (build 25.412-b01, mixed mode)
+```
+## Feature
+### test
+- xx5
+#### misc
+- xx4
+### ci
+#### misc
+- xx1
+- xx2
+- xx3
+## Commit logs
+| summary | cr |
+|-------|-------|
+| [Misc] Update version | [Issue#301](https://github.com/Accelerator1996/dragonwell8/issues/301) |
+| [Misc] Update version | [Issue#301](https://github.com/Accelerator1996/dragonwell8/issues/301) |
+| [EagerAppCDS] fix bug by clearing buffer before using | [Issue#646](https://github.com/dragonwell-project/dragonwell8/issues/646) |
+| [Misc] Update version | [Issue#301](https://github.com/dragonwell-project/dragonwell8/issues/301) |
+| [Backport] 8261354: SIGSEGV at MethodIteratorHost | [Issue#641](https://github.com/dragonwell-project/dragonwell8/issues/641) |
+# Alibaba Dragonwell 8.20.21-GA
 ## Feature
 ### test
 - xx4
@@ -470,11 +494,4 @@ OpenJDK 64-Bit Server VM (Alibaba Dragonwell 8.0.0-b48) (build 25.212-b04, mixed
 ```
 
 ## Bug fixes
-- [Issue 33](https://github.com/alibaba/dragonwell8/issues/33) Synchronize with OpenJDK upstream 212u-b04
-- [Issue 25](https://github.com/alibaba/dragonwell8/issues/25) Improve make.sh and add seperate version file.
-- [Issue 5](https://github.com/alibaba/dragonwell8/issues/5) Fix failed test case TestThreadAllocationEvent.java in debug mode
-- [Issue 6](https://github.com/alibaba/dragonwell8/issues/6) Add UnlockCommercialFeatures to improve compatibility for JFR
-- [Issue 29](https://github.com/alibaba/dragonwell8/issues/29) Add Mozilla cacerts
-- [Issue 30](https://github.com/alibaba/dragonwell8/issues/30) [Issue 34](https://github.com/alibaba/dragonwell8/issues/34) Update version
-- [Issue 11](https://github.com/alibaba/dragonwell8/issues/11) Backport JDK-8217359: C2 compiler triggers SIGSEGV after transformation in ConvI2LNode::Ideal
-- [Issue 13](https://github.com/alibaba/dragonwell8/issues/13) Backport JDK-8010500: [parfait] Possible null pointer dereference at hotsp
+- [Issue 33](https://gith
